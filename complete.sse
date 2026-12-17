@@ -1,0 +1,10 @@
+: sample stream
+
+data: {"choices":[{"delta":
+data: {"content":"你好"}}]}
+
+data: {"choices":[],"usage":{"total_tokens":8}}
+
+data: [DONE]
+
+: end of example
